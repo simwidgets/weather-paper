@@ -2,6 +2,25 @@
 
 All notable changes to the Weather Paper firmware. The latest firmware is always in [Releases](../../releases/latest).
 
+## [v1.1.9] - 2026-12-24
+
+### Added
+- Day length below the Sunset time (e.g. "11.92 hours"), centered under the sunrise/sunset block.
+
+### Changed
+- Sunrise/sunset block moved right 4px for better centering between the temperature and the wind dial.
+- Tightened and raised the sunrise/sunset block so the day length fits above the forecast line.
+
+## [v1.1.8] - 2026-12-21
+
+### Added
+- Battery-safe "holder" screen on first boot (no WiFi credentials): shows the SimWidgets mark + "Weather Paper" + "Press any button to start WiFi setup", keeps WiFi OFF, and deep-sleeps so an unconfigured gift device does not sit broadcasting the setup AP on battery. Any button press starts WiFi setup as before.
+
+## [v1.1.7] - 2026-12-21
+
+### Added
+- Firmware version shown on the WiFi SETUP screen (bottom-right), so a gift recipient can identify the version before connecting.
+
 ## [v1.1.6] - 2026-12-14
 
 ### Fixed
