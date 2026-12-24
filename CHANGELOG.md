@@ -2,6 +2,15 @@
 
 All notable changes to the Weather Paper firmware. The latest firmware is always in [Releases](../../releases/latest).
 
+## [v1.1.11] - 2026-12-24
+
+### Changed
+- Wind direction arrow moved fully inside the dial and enlarged (longer and wider than the cardinal wedges).
+- Day-length line raised to sit closer under the Sunset time.
+
+### Fixed
+- Firmware update no longer shows "Update failed" / "Check WiFi". On any failure it writes the reason to `log.txt` on the SD card and reboots — landing on the previous version if it truly failed, or the new one if it actually succeeded.
+
 ## [v1.1.9] - 2026-12-24
 
 ### Added
